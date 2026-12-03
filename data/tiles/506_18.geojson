@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[1.8380757,50.6675741]},"properties":{"category":"bakery","osm_id":14443504913}},{"type":"Feature","geometry":{"type":"Point","coordinates":[1.834684,50.6674682]},"properties":{"category":"bakery","name":"La Croquantine","osm_id":14443504932}}]}
