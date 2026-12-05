@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[4.6884591,44.5547421]},"properties":{"category":"bakery","name":"Uthopia","osm_id":11793877569}}]}
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[4.6884443,44.5547278]},"properties":{"category":"bakery","name":"Utopia","opening_hours":"Tu-Sa 08:00-13:00,15:00-19:00","phone":"+33 9 79 30 61 77","osm_id":11793877569}}]}
