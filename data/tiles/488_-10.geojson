@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.9001029,48.8008826]},"properties":{"category":"bakery","name":"Boulangerie Pâtisserie","osm_id":1921938639}}]}
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.9001577,48.8008886]},"properties":{"category":"bakery","name":"Au Fournil de Saint-Germain-de-Tallevende","opening_hours":"Tu-Sa 07:00-19:00; Su 07:00-13:00","phone":"+33 9 74 90 25 54","osm_id":1921938639}}]}
