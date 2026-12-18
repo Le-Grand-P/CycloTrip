@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2656279,47.9191746]},"properties":{"category":"bakery","osm_id":5245996120}}]}
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-0.2656279,47.9191746]},"properties":{"category":"bakery","name":"Boulangerie de la Mairie","osm_id":5245996120}}]}
