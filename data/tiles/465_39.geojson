@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[3.9240332,46.5337067]},"properties":{"category":"repair","osm_id":14502130901}},{"type":"Feature","geometry":{"type":"Point","coordinates":[3.9240477,46.5337062]},"properties":{"category":"compressed_air","osm_id":14502130902}}]}
