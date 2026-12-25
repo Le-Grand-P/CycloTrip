@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[1.7586219,50.0232807]},"properties":{"category":"bakery","osm_id":8371820617}}]}
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[1.7586219,50.0232807]},"properties":{"category":"bakery","name":"Boulangerie Valentin Mellier","phone":"+33 3 22 28 54 38","osm_id":8371820617}}]}
